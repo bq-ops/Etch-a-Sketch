@@ -2,17 +2,24 @@ body{
     text-align: center;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 .container{
-    width: 1000px;
-    margin: 0 auto;
-    
-    border-color: black;
-}
-.row{
+    width: 512px;
+    height: 512px;
     display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
 }
-.column{
-    background-color: lightgray;
-    flex: 1;
+
+.squares{
+    background-color: aliceblue;
+    box-sizing: border-box;
+}
+
+button{
+    width: 100px;
+    height: 50px;
+
 }
